@@ -2,12 +2,13 @@
 
 **Cybersecurity Analyst | SOC Analyst | Information Security Analyst**
 
-Profesional en ciberseguridad certificado **CompTIA Security+**, **BTL1**, con formación en ciberseguridad y redes, y enfoque en **Security Operations, Blue Team, detección de amenazas y análisis de incidentes**.
+Profesional en ciberseguridad certificado **CompTIA Security+**, **BTL1**, con formación en ciberseguridad, redes y AI y enfoque en **Security Operations, Blue Team, detección de amenazas y análisis de incidentes**.
 
 Desarrollo mi experiencia práctica mediante laboratorios que simulan entornos corporativos reales, combinando técnicas ofensivas con su detección, investigación y documentación.
 
 ##  Áreas de conocimiento
 
+* AI-Augmented Security / Agentes de IA
 * SOC Operations & Blue Team
 * Threat Detection & Log Analysis 
 * SIEM & Security Monitoring
@@ -19,6 +20,7 @@ Desarrollo mi experiencia práctica mediante laboratorios que simulan entornos c
 
 ## Tecnologías y herramientas
 
+AI & Automation: Python, LangGraph, OpenAI API, MCP (Model Context Protocol), Pydantic, FastAPI, Docker, GitHub Actions, pytest
 Cloud Security: AWS (CloudTrail, GuardDuty, IAM, S3, EventBridge, SNS), AWS CLI
 SIEM & Detection: Wazuh, Splunk, Sysmon
 Network Security: Wireshark, Suricata
@@ -32,11 +34,13 @@ Virtualization: VirtualBox
 
 ## Proyectos destacados
 
+#### [AI-Augmented-SOC-Analyst-Lab](.https://github.com/Jorgearaya24/AI-Augmented-SOC-Analyst-Lab)
+Construí un agente de IA que investiga alertas de seguridad, pero que nunca actúa por su cuenta.
+
 ### [Active Directory Attack & Detection Lab](https://github.com/Jorgearaya24/Active-directory-attack-and-detection)
 Entorno corporativo de AD simulado donde ejecuto ataques reales y valido su detección con un SIEM.
 
 ### [AWS Cloud Security Monitoring](https://github.com/Jorgearaya24/AWS-Cloud-security-monitoring)
-
 Monitoreo de seguridad en AWS con CloudTrail y GuardDuty: provoqué incidentes reales, los investigué y armé alertas automáticas.
 
 ### [EDR: Detección e Investigación en Endpoints](https://github.com/Jorgearaya24/EDR-Wazuh-Sysmon-Lab)
@@ -52,6 +56,9 @@ Laboratorio de detección con Sysmon y Splunk.
 ##  Certificación y formación
 
 **CompTIA Security+**
+**Blue Team Level 1 (BTL1)**
+**AZ 900 (en proceso)**
+**SC 200 (en proceso)**
 
 Formación en **Ciberseguridad y Redes / Cisco**, complementada con aprendizaje práctico en:
 
@@ -63,10 +70,11 @@ Formación en **Ciberseguridad y Redes / Cisco**, complementada con aprendizaje 
 - Incident Response
 - Digital Forensics
 - Offensive Security
+- AI-Augmented Security / Agentes de IAv
 
 ##  Contacto
 
-[LinkedIn] https://www.linkedin.com/in/jorge-andr%C3%A9s-araya-chinchila-b42a5b324/
+[LinkedIn] https://www.linkedin.com/in/jorge-andr%C3%A9s-araya-chinchilla-b42a5b324/
 
 [Gmail] jorgeandresaraya123@gmail.com
 
