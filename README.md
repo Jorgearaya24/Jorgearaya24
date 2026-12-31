@@ -34,7 +34,7 @@ Virtualization: VirtualBox
 
 ## Proyectos destacados
 
-### [AI-Augmented-SOC-Analyst-Lab](.https://github.com/Jorgearaya24/AI-Augmented-SOC-Analyst-Lab)
+### [AI-Augmented-SOC-Analyst-Lab](https://github.com/Jorgearaya24/AI-Augmented-SOC-Analyst-Lab)
 Construí un agente de IA que investiga alertas de seguridad, pero que nunca actúa por su cuenta.
 
 ### [Active Directory Attack & Detection Lab](https://github.com/Jorgearaya24/Active-directory-attack-and-detection)
