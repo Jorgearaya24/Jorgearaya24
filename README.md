@@ -2,7 +2,7 @@
 
 **Cybersecurity Analyst | SOC Analyst | Information Security Analyst**
 
-Profesional en ciberseguridad certificado **CompTIA Security+**, **BTL1**, con formación en ciberseguridad, redes y AI y enfoque en **Security Operations, Blue Team, detección de amenazas y análisis de incidentes**.
+Profesional en ciberseguridad certificado **CompTIA Security+**, **BTL1**, con formación en ciberseguridad, redes y AI y enfoque en **Cybersecurity Analyst, SOC, Detección de amenazas, AD Security, AWS Cloud Security, SIEM, AI Security.
 
 Desarrollo mi experiencia práctica mediante laboratorios que simulan entornos corporativos reales, combinando técnicas ofensivas con su detección, investigación y documentación.
 
